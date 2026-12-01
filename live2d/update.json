@@ -1,0 +1,14 @@
+{
+  "app": "live2d",
+  "title": "OTs-14 Live2D 角色卡",
+  "version": "1.0.1",
+  "notes": "新增内置实时更新：启动静默检查 + 每 15 分钟自动复查 + 发现新版本一键下载；下载源已写死，不可修改。",
+  "page": "https://github.com/Like6666666666/app-updates",
+  "files": [
+    {
+      "name": "live2d-ots14.html",
+      "url": "https://raw.githubusercontent.com/Like6666666666/app-updates/main/live2d/live2d-ots14.html",
+      "size": 6671091
+    }
+  ]
+}
